@@ -1,0 +1,137 @@
+[
+    {
+        "id": 1001,
+        "title": "Incorrect Billing Address",
+        "description": "Customer's billing address shows a different city. They updated it but it still displays the old one.",
+        "customer": "John Doe",
+        "priority": "High",
+        "status": "In Progress",
+        "createdAt": "2026-03-04"
+    },
+    {
+        "id": 1002,
+        "title": "Payment Failed During Checkout",
+        "description": "Customer's payment failed during checkout process. They tried again but the transaction still did not complete.",
+        "customer": "Sarah Khan",
+        "priority": "High",
+        "status": "Open",
+        "createdAt": "2026-03-03"
+    },
+    {
+        "id": 1003,
+        "title": "Account Login Issue",
+        "description": "Customer cannot log into their account dashboard. They reset the password but access is still denied.",
+        "customer": "Michael Smith",
+        "priority": "Medium",
+        "status": "In Progress",
+        "createdAt": "2026-03-02"
+    },
+    {
+        "id": 1004,
+        "title": "Order Not Delivered",
+        "description": "Customer's order was marked as delivered. They checked everywhere but the package was not received.",
+        "customer": "Emily Johnson",
+        "priority": "High",
+        "status": "In Progress",
+        "createdAt": "2026-03-01"
+    },
+    {
+        "id": 1005,
+        "title": "Refund Not Processed",
+        "description": "Customer returned the purchased item recently. They expected a refund but no payment has been credited.",
+        "customer": "David Brown",
+        "priority": "High",
+        "status": "In Progress",
+        "createdAt": "2026-02-28"
+    },
+    {
+        "id": 1006,
+        "title": "Profile Picture Upload Error",
+        "description": "Customer receives an error while uploading profile picture. They retried multiple times but it still fails.",
+        "customer": "Amelia Baker",
+        "priority": "Low",
+        "status": "Open",
+        "createdAt": "2026-02-27"
+    },
+    {
+        "id": 1007,
+        "title": "Slow Website Performance",
+        "description": "Customer reports that the website is loading very slowly, especially the product listings page.",
+        "customer": "Robert Wilson",
+        "priority": "Medium",
+        "status": "In Progress",
+        "createdAt": "2026-02-26"
+    },
+    {
+        "id": 1008,
+        "title": "Email Subscription Problem",
+        "description": "Customer is not receiving any newsletter or notification emails despite being subscribed.",
+        "customer": "Jessica Lee",
+        "priority": "Low",
+        "status": "Resolved",
+        "createdAt": "2026-02-25"
+    },
+    {
+        "id": 1009,
+        "title": "Duplicate Charge on Invoice",
+        "description": "Customer noticed they were charged twice for the same subscription period. Needs immediate reversal.",
+        "customer": "Thomas Wright",
+        "priority": "High",
+        "status": "Open",
+        "createdAt": "2026-02-24"
+    },
+    {
+        "id": 1010,
+        "title": "Feature Request: Dark Mode",
+        "description": "User is requesting a dark mode option for the dashboard to reduce eye strain during night use.",
+        "customer": "Laura Garcia",
+        "priority": "Low",
+        "status": "Open",
+        "createdAt": "2026-02-23"
+    },
+    {
+        "id": 1011,
+        "title": "API Access Denied",
+        "description": "Developer customer reporting 403 Forbidden errors when attempting to use their production API keys.",
+        "customer": "Kevin Chen",
+        "priority": "High",
+        "status": "In Progress",
+        "createdAt": "2026-02-22"
+    },
+    {
+        "id": 1012,
+        "title": "Discount Code Not Working",
+        "description": "The promotional code 'SAVE20' is returning an 'Invalid' error at checkout for eligible items.",
+        "customer": "Sophia Miller",
+        "priority": "Medium",
+        "status": "Resolved",
+        "createdAt": "2026-02-21"
+    },
+    {
+        "id": 1013,
+        "title": "Mobile App Crashing",
+        "description": "The iOS app crashes immediately upon opening the 'Orders' tab. Reinstalling didn't help.",
+        "customer": "James Taylor",
+        "priority": "High",
+        "status": "In Progress",
+        "createdAt": "2026-02-20"
+    },
+    {
+        "id": 1014,
+        "title": "Broken Image Links",
+        "description": "Several product images on the electronics category page are showing as broken links.",
+        "customer": "Olivia Martinez",
+        "priority": "Low",
+        "status": "Resolved",
+        "createdAt": "2026-02-19"
+    },
+    {
+        "id": 1015,
+        "title": "Cant Delete Account",
+        "description": "Customer wants to close their account but the 'Delete Account' button in settings is unresponsive.",
+        "customer": "Daniel White",
+        "priority": "Medium",
+        "status": "Open",
+        "createdAt": "2026-02-18"
+    }
+]
